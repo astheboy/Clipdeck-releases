@@ -4,6 +4,10 @@
 
 복사한 것을 모두 기억해 두는 Windows 클립보드 관리 앱. 트레이에 상주하고, **Ctrl+Shift+V**를 누르면 화면 아래에서 카드 줄이 올라온다. 열리자마자 타이핑하면 검색되고, Enter로 원래 쓰던 창에 붙여넣는다.
 
+![Clipdeck 패널](screenshots/panel-light.png)
+
+![Clipdeck 패널 (다크 모드)](screenshots/panel-dark.png)
+
 ## 받기
 
 [Releases](https://github.com/astheboy/Clipdeck-releases/releases/latest)에서 `Clipdeck-win-x64-<버전>.zip`을 받는다.
