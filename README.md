@@ -10,19 +10,24 @@
 
 ## 받기
 
-[Releases](https://github.com/astheboy/Clipdeck-releases/releases/latest)에서 `Clipdeck-win-x64-<버전>.zip`을 받는다.
+**[Clipdeck-Setup.exe 받기](https://github.com/astheboy/Clipdeck-releases/releases/latest/download/Clipdeck-Setup.exe)** (설치본, 권장)
 
-## 설치
+단독 실행 파일을 원하면 [Releases](https://github.com/astheboy/Clipdeck-releases/releases/latest)에서 `Clipdeck-win-x64-<버전>.zip`을 받는다.
 
-1. zip을 풀고 `Clipdeck.exe`를 원하는 폴더에 둔다. 예: `%LOCALAPPDATA%\Programs\Clipdeck\`
-2. `Clipdeck.exe`를 실행한다. 설치 프로그램은 없다.
-3. 처음 한 번은 Windows SmartScreen이 "Windows의 PC 보호"라며 막는다(서명하지 않은 개인 제작 앱). **추가 정보 → 실행**을 누른다.
+## 설치 (1.2.1부터)
+
+1. `Clipdeck-Setup.exe`를 실행한다. 관리자 권한 없이 내 계정에만 설치되고, 바탕화면·시작 메뉴에 바로가기가 생긴다.
+2. 처음 한 번은 Windows SmartScreen이 "Windows의 PC 보호"라며 막는다(서명하지 않은 개인 제작 앱). **추가 정보 → 실행**을 누른다.
+3. 단독 exe를 쓰고 있었다면 트레이에서 **종료**한 뒤 설치한다. 기록·핀보드·설정과 자동 실행은 그대로 이어진다.
+
+지우기: Windows 설정 → 앱 → Clipdeck → 제거. 기록 폴더 `%LOCALAPPDATA%\Clipdeck\`는 남는다.
 
 요구 사항: Windows 10 22H2 또는 Windows 11, x64
 
 ## 업데이트
 
-트레이 아이콘에서 **종료** → `Clipdeck.exe`를 새 파일로 교체 → 실행. 기록과 설정은 `%LOCALAPPDATA%\Clipdeck\`에 있어서 그대로 유지된다.
+- **설치본**: 저절로 된다. 6시간마다 새 버전을 찾아 미리 받아 두고, 다음에 켤 때 바꾼다. 바로 바꾸려면 트레이의 **업데이트하고 다시 시작**을 누른다.
+- **단독 exe**: 트레이 아이콘에서 **종료** → `Clipdeck.exe`를 새 파일로 교체 → 실행. 기록과 설정은 `%LOCALAPPDATA%\Clipdeck\`에 있어서 그대로 유지된다.
 
 ## 키
 
@@ -43,7 +48,7 @@
 
 Ctrl+Shift+V는 크롬·Teams 등에서 "서식 없이 붙여넣기" 단축키다. Clipdeck이 켜져 있으면 그 대신 패널이 열리므로, 서식 없이 붙여넣으려면 패널에서 Shift+Enter를 쓴다.
 
-## 셸프 (1.1.0)
+## 셸프
 
 파일·글·이미지·링크를 잠깐 올려 두는 작은 떠 있는 창. 여러 곳에서 모은 것을 한 번에 끌어다 놓을 수 있다.
 
@@ -52,7 +57,9 @@ Ctrl+Shift+V는 크롬·Teams 등에서 "서식 없이 붙여넣기" 단축키�
 - 셸프를 잡고 끌면 전부, Alt를 누른 채 끌면 맨 위 하나만 끌린다. 폴더에 놓은 뒤 원본 옮기기를 고르면 원본은 휴지통으로 간다.
 - 두 번 누르면 파일은 원본으로, 링크는 브라우저로 열린다.
 - 담긴 셸프는 가장자리·모서리를 끌어 크기를 바꾼다(1.1.1). 가장자리를 두 번 누르면 기본 크기로 돌아온다.
-- 여러 셸프 탭, 바탕화면에 고정, 핀보드로 저장, 7일 뒤 자동 정리. 셸프를 비워도 기록은 남는다.
+- **포스트잇처럼 여러 개(1.2.1)**: 머리 줄의 ＋를 누르면 곁에 새 셸프 창이 생긴다. 셸프마다 색이 다르고(이름 오른쪽 클릭 › 색), 아무것도 넣지 않은 새 셸프는 패널을 닫으면 사라진다. Ctrl+S는 마지막으로 쓴 셸프로 보낸다.
+- **바탕화면에 고정**: 고정한 셸프는 비어도 화면에 남고, 다시 켜도 그 자리에 나오며, 자동 정리에서 빠진다.
+- 핀보드로 저장(셸프 내용을 패널 핀보드로 옮겨 보관), 7일 뒤 자동 정리. 셸프를 비워도 기록은 남는다.
 
 ## 개인정보
 
